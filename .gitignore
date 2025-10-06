@@ -1,0 +1,41 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+temp_uploads/
+*.tmp
+
+# Environment variables
+.env
+
+# Model cache
+.cache/
+models/
+
+# Results
+results.json
+
+# Test reports
+reports/
+*.html
+*_stats.csv
+*_failures.csv
+*_exceptions.csv
+
+# Sample Images
+sample_images/*
+
+# Logs
+logs/*
